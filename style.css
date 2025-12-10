@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef6e8;
+}
+
+header {
+    background: #3b7d2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.active {
+    text-decoration: underline;
+}
+
+.hero {
+    background: #d3f0c8;
+    padding: 80px;
+    text-align: center;
+}
+
+.content {
+    padding: 40px;
+}
+
+ul li {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #3b7d2f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #2a5b21;
+}
+
+form {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea {
+    margin-bottom: 12px;
+    padding: 10px;
+}
+
+.tip-box {
+    padding: 20px;
+    background: #fff;
+    border: 2px solid #3b7d2f;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #3b7d2f;
+    color: white;
+    margin-top: 40px;
+}
